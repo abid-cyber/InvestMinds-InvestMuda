@@ -1,0 +1,53 @@
+# Environment & Secrets
+.env
+.env.backup
+.env.production
+*.env
+
+# Log files
+*.log
+hs_err_pid*.log
+
+# Laravel
+backend-laravel/vendor/
+backend-laravel/node_modules/
+backend-laravel/storage/*.key
+backend-laravel/storage/framework/cache/data/*
+backend-laravel/storage/framework/sessions/*
+backend-laravel/storage/framework/testing/*
+backend-laravel/storage/framework/views/*
+backend-laravel/storage/logs/*
+backend-laravel/bootstrap/cache/*
+
+# Flutter / Dart
+investmuda/.dart_tool/
+investmuda/.flutter-plugins
+investmuda/.flutter-plugins-dependencies
+investmuda/.pub-cache/
+investmuda/.pub/
+investmuda/build/
+investmuda/ephemeral/
+investmuda/android/.gradle
+investmuda/android/captures/
+investmuda/android/gradlew
+investmuda/android/gradlew.bat
+investmuda/android/local.properties
+investmuda/ios/Flutter/App.framework
+investmuda/ios/Flutter/Flutter.framework
+investmuda/ios/Flutter/Flutter.podspec
+investmuda/ios/Flutter/Generated.xcconfig
+investmuda/ios/Flutter/app.flx
+investmuda/ios/Flutter/app.zip
+investmuda/ios/Flutter/flutter_assets/
+investmuda/ios/ServiceDefinitions
+investmuda/ios/Runner/GeneratedPluginRegistrant.h
+investmuda/ios/Runner/GeneratedPluginRegistrant.m
+investmuda/doc/api/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
